@@ -1,0 +1,38 @@
+- SSSS810701
+  - スライドスイッチ スライドスイッチ Horiz 1 Pole 2 Pos 1.1 Knob 1.5 Travel
+- PRTR5V0U2X,215
+  - ESDサプレッサ/ TVSダイオード ESDサプレッサ/ TVSダイオード 5.5V DUAL R-R ESD ULTRA LOW CAP
+- 217175-0001
+  - USBコネクタ USBコネクタ Top-Mnt SMT 6Ckt Type C Rec.
+- 3-1478978-1
+  - RFコネクタ / 同軸コネクタ RFコネクタ / 同軸コネクタ R/A PCB SKT GB
+- LP2989IM-3.3/NOPB
+  - LDO電圧レギュレータ LDO電圧レギュレータ 500Ma Low Noise LDO
+- LTC6957IMS-3#PBF
+  - クロックバッファ クロックバッファ Low Phase Noise, Dual Output Buffer/Driver/Logic Converter with CMOS Outputs
+- WBC16-1TLC
+  - オーディオトランス / シグナルトランス オーディオトランス / シグナルトランス WBC SMT Mini Wdebnd 1:16 0.600-300 MHz
+- 885012207045
+  - 積層セラミックコンデンサ MLCC - SMD/SMT 積層セラミックコンデンサ MLCC - SMD/SMT WCAP-CSGP 0.1uF 0805 10% 16V MLCC
+- 885012207039
+  - 積層セラミックコンデンサ MLCC - SMD/SMT 積層セラミックコンデンサ MLCC - SMD/SMT WCAP-CSGP 0.01uF 0805 10% 16V MLCC
+- APT2012SRCPRV
+  - 標準 LED - SMD 標準 LED - SMD RED WATER CLEAR
+- CRGCQ0805J220R
+  - 厚膜抵抗器 - SMD 厚膜抵抗器 - SMD CRGCQ 0805 220R 5% SMD Resistor
+- CR0805-JW-512ELF
+  - 厚膜抵抗器 - SMD 厚膜抵抗器 - SMD 5.1K 5%
+- CR0805-JW-472ELF
+  - 厚膜抵抗器 - SMD 厚膜抵抗器 - SMD 4.7KOHM 1/8WATT 5%
+- CR0805-JW-101ELF
+  - 厚膜抵抗器 - SMD 厚膜抵抗器 - SMD 100ohm 5%
+- CR0805-JW-220ELF
+  - 厚膜抵抗器 - SMD 厚膜抵抗器 - SMD 22ohm 5%
+- CR0805-JW-334ELF
+  - 厚膜抵抗器 - SMD 厚膜抵抗器 - SMD 330K 5%
+- 0805X225J160CT
+  - 積層セラミックコンデンサ MLCC - SMD/SMT 積層セラミックコンデンサ MLCC - SMD/SMT 0805 MLCC X5R 2.2 uF +/- 5% 16 V T&R GP
+- C0805C475J4RACAUTO
+  - 積層セラミックコンデンサ MLCC - SMD/SMT 積層セラミックコンデンサ MLCC - SMD/SMT 16V 4.7uF X7R 0805 5% AEC-Q200
+- MBR0520LT3G
+  - ショットキーダイオードおよび整流器 ショットキーダイオードおよび整流器 0.5A 20V
