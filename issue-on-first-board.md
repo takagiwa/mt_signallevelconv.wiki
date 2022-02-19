@@ -1,0 +1,1 @@
+modifying foot print needed for trans and USB power protection
